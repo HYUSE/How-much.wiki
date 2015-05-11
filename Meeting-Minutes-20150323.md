@@ -10,11 +10,13 @@ Auditor : 이은재
 * Application LIfecycle
 * Meeting about the design layout.
 * Meeting about specific features of the core functions
+
 ## New Business
 * DB design
 * Creating Milestones
 * Search index design decisions
 * The name of the application
+
 ## Old Business
 ### Application Lifecycle
 Draw the lifecycle of the application must show the overall flow chart of the application
