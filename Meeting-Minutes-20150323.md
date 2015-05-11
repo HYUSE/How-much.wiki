@@ -23,6 +23,7 @@ Draw the lifecycle of the application must show the overall flow chart of the ap
 ### Determine the design layout of the application
 Based on the life cycle visualize the activity layout
 ### Key features detailed
+
 ## New Business
 ### DB Design
 * region_do
@@ -55,41 +56,50 @@ Logo
 * User is in DB
 * Go to Main activity
 * Show Logo 
+
 Main
 Home
 * Provide a preference item list
 * Use Android Databese (SQLite)
 * Sort Order : Favorites - Frequency - 가나다
+
 GPS
 * Update current position automatically or manually
+
 Search index
 * Divided by the total of the tertiary classification also allows the user to select directly
 * Main category : item classification
 * Sub category : item
 * Ssub category : breed
+
 Result
 * Show the price of selected items from the index and search
 * Function 1 : Weekly quote graph
 * Function 2 : Check price in other cities by selecting cities
 * Function 3 : Select wholesale or retail
+
 Retrieve
 * The user selects the desired item directly
 * Function 1 : Searches list
 * Function 2 : Search autocomplete
+
 Button frame
 * Home button : when occur event, change main frame
 * GPS button : when occur event, change main frame
 * Search index button : when occur event, change main frame
 * Retrieve button : when occur event, change main frame
+
 Server
 * DB
 * Implement information
-Show search result
-Search autocomplete
-Import main category, sub category, and ssub category
-import result data
+* Show search result
+* Search autocomplete
+* Import main category, sub category, and ssub category
+* import result data
+
 # Next Meeting
 March 26 (HYCube Room OR SMaSH ROOM)
+
 # Next Meeting Agenda Items
 * Design the class diagram 
 * Draw gantt chart
