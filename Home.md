@@ -7,12 +7,12 @@ Auditor : 이은재
 
 # Agenda
 ## Old Business
-### Eunjae has created a plan.
-### Determine topics.
+Eunjae has created a plan.
+Determine topics.
 ## New Business
 ### Application LIfecycle
-#### Meeting about the design layout.
-### Meeting about specific features of the core functions
+Meeting about the design layout.
+Meeting about specific features of the core functions
 ## Old Business
 ### Plan Draft
 Visualizing the overview and key features
